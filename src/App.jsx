@@ -53,14 +53,14 @@ function App() {
       <section id="home" className="hero">
         <div className="hero-text">
           <h1>Hello, I&apos;m Tharusha 👋</h1>
-          <p className="about">Undergraduate Student Software Engineering | UI/UX Enthusiast</p>
+          <p className="about">Undergraduate Student Software Engineering | Graphic Designer | UI/UX Enthusiast</p>
           <p className="bio">I am Motivated and detail-oriented undergraduate Software Engineering student with a strong <br></br>
             passion for software engineering, web development, and IT systems. Actively learning new technologies <br></br>and
             building real-world projects, with practical experience in programming, networking, and database
             management. Skilled at applying technical knowledge to solve real-world problems, with a commitment <br></br>
             to continuous learning and professional growth. Eager to contribute to innovative projects, collaborate <br></br>
             with dynamic teams, and develop industry-ready skills in software engineering.</p>
-          <a className="quick-access-btn" href="#contact">Contact Me</a><a href="https://drive.google.com/file/d/1Rq5XyFiwGv2_odFtTfa43n6dIhx7PU6q/view?usp=sharing" target="_blank" rel="noreferrer" className="hero-btn-new">View My CV</a>
+          <a className="quick-access-btn" href="#contact">Contact Me</a><a href="https://drive.google.com/file/d/1aGWAiTu7EnPqThyRSS1LjqiDrCx7x8Ky/view?usp=sharing" target="_blank" rel="noreferrer" className="hero-btn-new">View My CV</a>
           <div className="social-media"><a href="https://www.linkedin.com/in/tharushaprabodhyaya/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i className="fa-brands fa-square-linkedin" aria-hidden="true"></i></a>
             <a href="https://x.com/Tharusha5856" target="_blank" rel="noreferrer"><i class="fa-brands fa-square-x-twitter"></i></a>
             <a href="https://github.com/tharushaprabodhyaya" target="_blank" rel="noreferrer"><i class="fa-brands fa-square-github"></i></a>

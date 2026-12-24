@@ -6,6 +6,12 @@ const projects = [
     { title: 'Malcolm Lismore Photography Website', category: 'Software & Web', description: 'Technologies: HTML, CSS, JS', image: '/images/Project01.png', link: 'https://malcolmlismorephotography.netlify.app/home' },
     { title: 'E-space Solutions DBMS', category: 'Software & Web', description: 'Technologies: C#, SQL Sever, Guna, Krypton', image: '/images/Project02.jpg', link: 'https://github.com/tharushaprabodhyaya/Malcolm_Lismore_Photography_Website' },
     { title: 'Fresh Grocers Grocery Ordering Website UI Designs', category: 'UI/UX & Mobile', description: 'Technologies & Tools: Figma, Mockups', image: '/images/Project03.png', link: 'https://www.behance.net/gallery/236176743/Fresh-Grocers-Grocery-Ordering-Website-UI-Designs' },
+    { title: 'ClickCart E-Commerce App UI Design', category: 'UI/UX & Mobile', description: 'Technologies & Tools: Figma, Mockups', image: '/images/ClickCart.png', link: 'https://www.behance.net/gallery/242240741/ClickCart-E-Commerce-App-UI' },
+    { title: 'VESPER Premium Skin Care Branding', category: 'Graphics & Illustrations', description: 'Technologies & Tools: Adobe Illustrator, Adobe Photoshop, Mockups', image: '/images/VesperLogo.png', link: 'https://www.behance.net/gallery/257418017/VESPER-PREMIUM-SKIN-CARE-BRANDING' },
+    { title: 'Social Media Posts', category: 'Graphics & Illustrations', description: 'Technologies & Tools: Adobe Illustrator, Adobe Photoshop, Canva', image: '/images/Hiring Post.png', link: 'https://drive.google.com/drive/folders/1rsaNbz2utByeeTZnHst5GFQ9nsvuwU_5?usp=drive_link' },
+    { title: 'Carousels', category: 'Graphics & Illustrations', description: 'Technologies & Tools: Adobe Illustrator, Adobe Photoshop, Canva', image: '/images/Carousels.png', link: 'https://drive.google.com/drive/folders/1ZgExeZZr97l_eU75Zb3TdgiKrNv-oQJ7?usp=drive_link' },
+
+
 ];
 
 function Projects() {
