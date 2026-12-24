@@ -1,5 +1,5 @@
 const certifications = [
-    { issuer: 'University of Moratuwa', title: 'Web Design for Beginners', image: '/images/uomLogo.png', link: 'https://open.uom.lk/verify' },
+    { issuer: 'University of Moratuwa', title: 'Web Design for Beginners', image: '/images/uomLogo.png', link: 'https://drive.google.com/file/d/1majCa3-xhncdZXbpWgt9SsWIHpt-8h-s/view?usp=drive_link' },
     { issuer: 'Simplilearn', title: 'Introduction to Graphic Design; Basics of UI/UX', image: '/images/smplilearnLogo.png', link: 'https://www.simplilearn.com/' },
     { issuer: 'Google', title: 'Gemini Certified University Student', image: '/images/googleLogo.webp', link: 'https://edu.google.accredible.com/7717e16d-a51c-4b08-ae61-5f48f6bc770a#acc.DL3Yjbdy' },
     { issuer: 'Great Learning', title: 'Frontend Development-HTML', image: '/images/greatlearningLogo.jpg', link: 'https://www.mygreatlearning.com/certificate/RGFRZIVK' },
