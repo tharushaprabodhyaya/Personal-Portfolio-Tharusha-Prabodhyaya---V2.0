@@ -7,12 +7,7 @@ import Skills from './components/Skills.jsx';
 
 
 function App() {
-  const [showWelcome, setShowWelcome] = useState(false);
-
-  useEffect(() => {
-    const hasSeenWelcome = window.localStorage.getItem('portfolio-welcome-seen');
-    setShowWelcome(!hasSeenWelcome);
-  }, []);
+  const [showWelcome, setShowWelcome] = useState(true);
 
   useEffect(() => {
     document.body.classList.toggle('welcome-open', showWelcome);
@@ -32,7 +27,6 @@ function App() {
   }, [showWelcome]);
 
   const closeWelcome = () => {
-    window.localStorage.setItem('portfolio-welcome-seen', 'true');
     setShowWelcome(false);
   };
 
