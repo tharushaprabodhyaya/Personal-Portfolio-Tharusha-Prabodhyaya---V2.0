@@ -8,6 +8,8 @@ import Skills from './components/Skills.jsx';
 
 function App() {
   const [showWelcome, setShowWelcome] = useState(true);
+  const [contactStatus, setContactStatus] = useState('');
+  const [isSending, setIsSending] = useState(false);
 
   useEffect(() => {
     document.body.classList.toggle('welcome-open', showWelcome);
@@ -28,6 +30,40 @@ function App() {
 
   const closeWelcome = () => {
     setShowWelcome(false);
+  };
+
+  const handleContactSubmit = async (event) => {
+    event.preventDefault();
+    setIsSending(true);
+    setContactStatus('');
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    const payload = {
+      name: formData.get('name'),
+      email: formData.get('email'),
+      message: formData.get('message'),
+    };
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+
+      if (!response.ok) {
+        const result = await response.json().catch(() => null);
+        throw new Error(result?.error || 'Form submission failed');
+      }
+
+      form.reset();
+      setContactStatus('Thanks! Your message has been sent.');
+    } catch (error) {
+      setContactStatus(error.message || 'Sorry, your message could not be sent. Please try again.');
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -78,7 +114,15 @@ function App() {
 
       <Skills />
 
-      <section id="contact" className="section contact"><h2>Contact Me</h2><form name="contact" method="post" data-netlify="true"><input type="hidden" name="form-name" value="contact" /><p><label>Name<input type="text" name="name" required /></label></p><p><label>Email<input type="email" name="email" required /></label></p><p><label>Message<textarea name="message" required /></label></p><p><button type="submit">Send</button></p></form><div className="links"><a href="https://github.com/tharushaprabodhyaya" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/tharushaprabodhyaya/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:tharushaprabodhyaya@gmail.com">Email</a><a href="#home">Portfolio</a><a href="https://www.behance.net/tharushaprabodhyaya" target="_blank" rel="noreferrer">Behance</a></div></section>
+      <section id="contact" className="section contact"><h2>Contact Me</h2>
+        <form name="contact" onSubmit={handleContactSubmit}>
+          <p>
+            <label>Name<input type="text" name="name" required />
+            </label></p><p><label>Email<input type="email" name="email" required />
+            </label></p><p><label>Message<textarea name="message" required />
+            </label></p><p><button type="submit" disabled={isSending}>{isSending ? 'Sending...' : 'Send'}</button></p>
+          {contactStatus && <p className="contact-status" role="status">{contactStatus}</p>}
+        </form><div className="links"><a href="https://github.com/tharushaprabodhyaya" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/tharushaprabodhyaya/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:tharushaprabodhyaya@gmail.com">Email</a><a href="#home">Portfolio</a><a href="https://www.behance.net/tharushaprabodhyaya" target="_blank" rel="noreferrer">Behance</a></div></section>
       <footer><p>© 2026 Tharusha Prabodhyaya. All rights reserved.<br />✨ v1.2.0</p></footer>
     </>
   );
